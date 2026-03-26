@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+</head>
+
+<body>
+  <nav class="navbar navbar-expand-lg bg-body-tertiary">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="home.html"><img src="boxer.png" class="bench" alt="Logo"></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+        aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav">
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="home.html">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="product.php">Products</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="about.html">About Us</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="contact.html">Contact Us</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+  <div id="carouselExampleAutoplaying" class="carousel slide" data-bs-ride="carousel">
+    <div class="carousel-inner">
+      <div class="carousel-item active">
+        <img src="boxercarousel.png" class="d-block w-100" alt="...">
+      </div>
+      <div class="carousel-item">
+        <img src="boxercarousel2.png" class="d-block w-100" alt="...">
+      </div>
+      <div class="carousel-item">
+        <img src="boxercarousel3.png" class="d-block w-100" alt="...">
+      </div>
+    </div>
+    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleAutoplaying"
+      data-bs-slide="prev">
+      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Previous</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleAutoplaying"
+      data-bs-slide="next">
+      <span class="carousel-control-next-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Next</span>
+    </button>
+  </div>
+
+  <div class="container mt-5">
+    <div class="row g-3 justify-content-center">
+      <div class="col">
+            <div class="card product-card h-100">
+              <img src="brief.jpeg">
+              <div class="card-body">
+                <h5 class="card-title">Used Brief</h5>
+                <p class="card-text">Price: PHP 99.99</p>
+                
+                <!-- Buy Now Button -->
+                <button class="btn btn-success mb-2">Checkout</button>
+              </div>
+            </div>
+          </div>
+
+                <div class="col">
+            <div class="card product-card h-100">
+              <img src="whiteboxer.jpg">
+              <div class="card-body">
+                <h5 class="card-title">Used Boxers</h5>
+                <p class="card-text">Price: PHP 99.99</p>
+                
+                <!-- Buy Now Button -->
+                <button class="btn btn-success mb-2">Checkout</button>
+              </div>
+            </div>
+          </div>
+
+                <div class="col">
+            <div class="card product-card h-100">
+              <img src="bench.jpeg">
+              <div class="card-body">
+                <h5 class="card-title">Black Boxers</h5>
+                <p class="card-text">Price: PHP 149.99</p>
+                
+                <!-- Buy Now Button -->
+                <button class="btn btn-success mb-2">Checkout</button>
+              </div>
+            </div>
+          </div>
+</main>
+
+  <footer class="bg-body-tertiary mt-5">
+    <div class="text-center bg-secondary py-2">
+      <small>© 2026 Your Company Name. All Rights Reserved.</small>
+    </div>
+  </footer>
+
+</body>
+<script src="js/bootstrap.min.js"></script>
+
+</html>

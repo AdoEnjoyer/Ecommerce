@@ -1,0 +1,79 @@
+html, body {
+  height: 100%;
+  margin: 0;
+}
+body {
+overflow-x: hidden;
+display: flex;
+flex-direction: column;
+}
+main {
+  flex: 1;
+}
+.bench {
+  width: 60px;
+  height: 60px;
+}
+.card {
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.212);
+}
+/* Product card fixed size */
+.product-card {
+  width: 100%;
+  max-width: 320px;      /* card width */
+  height: 450px;         /* card height */
+}
+
+/* FORCE product image size */
+.product-card .card-img-top {
+  width: 100%;
+  height: 220px;       /* fixed image height */
+  object-fit: cover;  /* crop image, don't stretch */
+  display: block;
+}
+
+/* Keep buttons at the bottom */
+.product-card .card-body {
+  display: flex;
+  flex-direction: column;
+}
+
+.product-card .card-body .btn {
+  margin-top: auto;
+}
+/*#carouselExampleAutoplaying {
+    max-width: 800px; /* max width of carousel */
+    /*margin: 0 auto;   /* center horizontally */
+/*}
+
+/*#carouselExampleAutoplaying .carousel-inner {
+    height: 400px;      /* height of carousel */
+/*}
+
+#carouselExampleAutoplaying .carousel-inner img {
+    max-height: 100%;   /* scale down to fit container height */
+    /*width: auto;
+    object-fit: contain; /* ensure no cropping */
+    /*display: block;
+    margin: 0 auto;     /* center image horizontally */
+/*}
+
+/* Limit carousel height */
+.carousel-inner img {
+    height: 500px; /* adjust height as needed */
+    object-fit: cover; /* crop image nicely */
+}
+
+/* Optional: center carousel and limit width */
+#carouselExampleAutoplaying {
+    max-width: 800px; /* adjust width */
+    margin: 0 auto;   /* center it */
+}
+input[type=number]::-webkit-inner-spin-button,
+input[type=number]::-webkit-outer-spin-button {
+    -webkit-appearance: none;
+}
+
+
+
+

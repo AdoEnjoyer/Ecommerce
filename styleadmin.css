@@ -1,0 +1,24 @@
+html, body {
+  height: 100%;
+  margin: 0;
+}
+body {
+overflow-x: hidden;
+display: flex;
+flex-direction: column;
+}
+main {
+  flex: 1;
+}
+.btn-primary {
+    background-color: rgb(74, 131, 41);
+    border: 1px solid rgb(74, 131, 41);
+}
+.btn-primary:hover {
+    background-color: rgb(65, 114, 37);
+    border: 1px solid rgb(65, 114, 37);
+}
+input[type=number]::-webkit-inner-spin-button,
+input[type=number]::-webkit-outer-spin-button {
+    -webkit-appearance: none;
+}
